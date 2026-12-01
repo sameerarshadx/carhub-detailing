@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carhub Detailing — Professional Detailing & Valets, Ballincollig, Cork</title>
+<meta name="description" content="Carhub Detailing, Unit 7 The Square, Ballincollig, Cork. Full valets, interior deep cleans, tar removal, machine polishing and ceramic coating. 4.9 from 140 Google reviews. Book online or call 085 820 6301.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07080A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#07080A; --ink2:#0D0F13; --panel:#12151B; --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --chrome:#ECEFF4; --text:#D9DEE6; --mute:#8D96A5; --blue:#5EA8FF; --blue2:#2F7BEA; --red:#E8382F;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Inter Tight',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(20px,5vw,64px); --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--text);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,textarea{font:inherit;color:inherit}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--blue)}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--chrome);letter-spacing:-.01em;line-height:1}
+h2{font-size:clamp(42px,9vw,92px)}
+.accent{color:var(--blue)}
+.wrap{padding:0 var(--pad);max-width:1440px;margin:0 auto}
+section{position:relative}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.line{display:block;overflow:hidden;padding-bottom:.08em}
+.line>span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.2,.8,.1,1)}
+.in .line>span,.line.in>span{transform:none}
+.in .line:nth-child(2)>span{transition-delay:.08s}.in .line:nth-child(3)>span{transition-delay:.16s}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  padding:14px var(--pad);padding-top:max(14px,env(safe-area-inset-top));transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
+header.solid{background:rgba(7,8,10,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font:700 21px/1 var(--sans);letter-spacing:.16em;color:var(--chrome)}
+.logo b i{font-style:normal;color:var(--blue)}
+.logo span{font-family:var(--mono);font-size:8.5px;letter-spacing:.42em;color:var(--mute);margin-top:5px}
+nav{display:none;gap:30px;font-size:14px;color:var(--mute)}
+nav a:hover{color:var(--chrome)}
+.hbtns{display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-blue{background:var(--blue);color:#04101F}
+.btn-blue:hover{background:#86BEFF}
+.btn-ghost{border:1px solid var(--line2);color:var(--chrome)}
+.btn-ghost:hover{border-color:var(--chrome)}
+.btn-sm{height:40px;padding:0 16px;font-size:14px}
+.hcall{display:none}
+.status{display:inline-flex;align-items:center;gap:8px}
+.dot{width:7px;height:7px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pulse 2s infinite}
+.dot.closed{background:var(--red);animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#000}
+.hero-media{position:absolute;inset:0}
+.hero-media .panel{position:absolute;inset:0;overflow:hidden}
+.hero-media video{width:100%;height:100%;object-fit:cover}
+.hero-media .p2{display:none}
+#fog{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
+.hero-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,8,10,.5) 0%,rgba(7,8,10,0) 16%,rgba(7,8,10,0) 30%,rgba(7,8,10,.82) 50%,rgba(7,8,10,.94) 66%,var(--ink) 100%)}
+.hero-copy{position:absolute;left:0;right:0;bottom:0;padding:0 var(--pad) calc(96px + env(safe-area-inset-bottom));pointer-events:none}
+.hero-copy>*{pointer-events:auto}
+.hero h1{font-size:clamp(52px,14.5vw,128px);line-height:.93;margin:14px 0 18px}
+.hero p.lead{max-width:30ch;font-size:17px;color:var(--text)}
+.hero .ctas{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.rating{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--chrome)}
+.stars{color:#FFC84A;letter-spacing:2px;font-size:13px}
+.wipe-hint{position:absolute;top:calc(100px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);color:rgba(255,255,255,.85);pointer-events:none;transition:opacity .6s;text-shadow:0 1px 8px rgba(0,0,0,.5);white-space:nowrap}
+.wipe-hint.gone{opacity:0}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--ink2)}
+.marquee .track{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite}
+.marquee span{font-family:var(--serif);font-size:26px;color:var(--chrome);white-space:nowrap;display:flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* intro */
+.intro{padding-top:110px;padding-bottom:70px}
+.intro .big{font-family:var(--serif);font-size:clamp(32px,6.6vw,64px);line-height:1.08;color:var(--chrome);max-width:20ch}
+.intro .big em{font-style:normal;color:var(--blue)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:54px}
+.fact{background:var(--ink);padding:22px 18px}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:44px;color:var(--chrome);line-height:1}
+.fact span{display:block;margin-top:8px;font-size:13.5px;color:var(--mute)}
+
+/* services */
+.services{padding-top:70px;padding-bottom:90px}
+.sv-head{display:flex;flex-direction:column;gap:18px;margin-bottom:40px}
+.sv-head p{color:var(--mute);max-width:44ch}
+.sv-grid{display:block}
+.sv-list{border-top:1px solid var(--line)}
+.sv{border-bottom:1px solid var(--line)}
+.sv-row{width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) 28px;align-items:center;gap:6px;padding:22px 0;text-align:left}
+.sv-row .n{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.sv-row h3{font-size:clamp(27px,7.4vw,46px);overflow-wrap:break-word;padding-right:8px}
+.sv-row .pm{width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);position:relative;transition:transform .4s,background .3s}
+.sv-row .pm::before,.sv-row .pm::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--chrome);transform:translate(-50%,-50%)}
+.sv-row .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.sv.open .pm{transform:rotate(45deg);background:var(--blue);border-color:var(--blue)}
+.sv.open .pm::before,.sv.open .pm::after{background:#04101F}
+.sv.open .sv-row h3{color:var(--blue)}
+.sv-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.7,.2,1)}
+.sv.open .sv-body{grid-template-rows:1fr}
+.sv-body>div{overflow:hidden}
+.sv-inner{padding:0 0 26px 50px;display:grid;gap:16px}
+.sv-inner .thumb{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--panel)}
+.sv-inner .thumb img,.sv-inner .thumb video{width:100%;height:100%;object-fit:cover}
+.sv-inner p{color:var(--text);max-width:52ch}
+.sv-inner ul{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--mute)}
+.sv-inner li{display:flex;gap:10px}
+.sv-inner li::before{content:"";flex:0 0 6px;height:6px;margin-top:9px;border-radius:50%;background:var(--blue)}
+.sv-inner .btn{justify-self:start}
+.sv-media{display:none}
+
+/* film band */
+.band{position:relative;height:88svh;min-height:520px;overflow:hidden}
+.band video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--ink) 0%,rgba(7,8,10,.15) 25%,rgba(7,8,10,.25) 60%,var(--ink) 100%)}
+.band .copy{position:absolute;z-index:2;left:0;right:0;bottom:12%;padding:0 var(--pad)}
+.band h2{font-size:clamp(46px,11vw,120px);max-width:12ch}
+.band p{margin-top:16px;max-width:34ch;color:var(--text)}
+
+/* work */
+.work{padding:100px 0 90px;overflow:hidden}
+.work .wrap{display:flex;flex-direction:column;gap:16px;margin-bottom:38px}
+.work .wrap p{color:var(--mute);max-width:46ch}
+.rows{display:grid;gap:12px}
+.row{display:flex;gap:12px;width:max-content;animation:drift 60s linear infinite}
+.row.rev{animation-direction:reverse;animation-duration:70s}
+.rows:hover .row{animation-play-state:paused}
+.row button{flex:0 0 auto;width:min(58vw,300px);aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:var(--panel)}
+.row button:nth-child(3n+2){aspect-ratio:4/5}
+.row img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.row button:hover img{transform:scale(1.05)}
+@keyframes drift{to{transform:translateX(-50%)}}
+.lb{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:86svh;border-radius:12px}
+.lb button{position:absolute;top:calc(14px + env(safe-area-inset-top));right:16px;height:44px;padding:0 18px;border:1px solid var(--line2);border-radius:999px}
+
+/* steps */
+.how{padding-top:90px;padding-bottom:90px}
+.steps{display:grid;gap:14px;margin-top:40px}
+.step{border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;background:linear-gradient(180deg,var(--ink2),var(--ink))}
+.step .k{font-family:var(--mono);font-size:12px;color:var(--blue)}
+.step h3{font-size:34px;margin:14px 0 10px}
+.step p{color:var(--mute);font-size:15px}
+
+/* booking */
+.book{padding:100px 0 110px;background:radial-gradient(120% 70% at 50% 0%,rgba(94,168,255,.10),transparent 60%),var(--ink)}
+.book-head{display:flex;flex-direction:column;gap:16px;margin-bottom:34px}
+.book-head p{color:var(--mute);max-width:46ch}
+.bk{display:grid;gap:18px}
+.bk-card{border:1px solid var(--line2);border-radius:22px;background:rgba(18,21,27,.75);backdrop-filter:blur(8px);overflow:hidden}
+.progress{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.progress button{padding:14px 6px 12px;text-align:left;border-right:1px solid var(--line);color:var(--mute);position:relative}
+.progress button:last-child{border-right:0}
+.progress button i{display:block;font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em}
+.progress button b{display:block;font-weight:500;font-size:13px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.progress button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.progress button.done{color:var(--text)}
+.progress button.done::after{transform:scaleX(1);opacity:.4}
+.progress button.cur{color:var(--chrome)}
+.progress button.cur::after{transform:scaleX(1);opacity:1}
+.progress button:disabled{cursor:default}
+.pane{display:none;padding:24px 18px 8px}
+.pane.on{display:block;animation:pin .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes pin{from{opacity:0;transform:translateY(12px)}}
+.pane h3{font-size:34px;margin-bottom:6px}
+.pane .sub{color:var(--mute);font-size:14.5px;margin-bottom:20px}
+.opts{display:grid;gap:10px}
+.opt{position:relative;display:block;border:1px solid var(--line2);border-radius:14px;padding:16px 46px 16px 16px;text-align:left;transition:border-color .2s,background .2s;width:100%}
+.opt b{display:block;font-weight:600;color:var(--chrome);font-size:16px}
+.opt span{display:block;font-size:13.5px;color:var(--mute);margin-top:3px}
+.opt::after{content:"";position:absolute;right:16px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;border:1.5px solid var(--line2);transition:all .2s}
+.opt.sel{border-color:var(--blue);background:rgba(94,168,255,.08)}
+.opt.sel::after{border-color:var(--blue);background:var(--blue);box-shadow:inset 0 0 0 3px #12151B}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);font-size:14px;color:var(--text);display:inline-flex;align-items:center;transition:all .2s}
+.chip.sel{background:var(--blue);border-color:var(--blue);color:#04101F;font-weight:600}
+.lbl{display:block;margin:22px 0 10px;color:var(--mute)}
+.veh{grid-template-columns:1fr 1fr}
+.veh .opt{padding:16px 14px;text-align:left}
+.veh .opt::after{display:none}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-size:13px;color:var(--mute)}
+.field input,.field textarea{width:100%;background:var(--ink);border:1px solid var(--line2);border-radius:12px;padding:14px;font-size:16px;outline:none;transition:border-color .2s}
+.field input:focus,.field textarea:focus{border-color:var(--blue)}
+.field textarea{min-height:92px;resize:vertical}
+.two{display:grid;gap:0 12px}
+.days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 -18px;padding-left:18px;padding-right:18px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 66px;scroll-snap-align:start;border:1px solid var(--line2);border-radius:14px;padding:10px 0;text-align:center;transition:all .2s}
+.day i{display:block;font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mute)}
+.day b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1;color:var(--chrome)}
+.day small{display:block;font-size:11px;color:var(--mute)}
+.day.sel{background:var(--blue);border-color:var(--blue)}
+.day.sel i,.day.sel b,.day.sel small{color:#04101F}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.time{height:46px;border:1px solid var(--line2);border-radius:12px;font-size:15px;font-variant-numeric:tabular-nums;transition:all .2s}
+.time.sel{background:var(--blue);border-color:var(--blue);color:#04101F;font-weight:600}
+.time:disabled{opacity:.28;text-decoration:line-through;cursor:not-allowed}
+.note{font-size:13px;color:var(--mute);margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.bk-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 18px;border-top:1px solid var(--line);margin-top:18px}
+.bk-foot .mini{font-size:13px;color:var(--mute);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bk-foot .btns{display:flex;gap:8px;flex:0 0 auto}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.summary{border:1px solid var(--line);border-radius:22px;padding:22px 20px;background:var(--ink2);display:none}
+.summary h4{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--chrome);margin:10px 0 16px}
+.sum-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px}
+.sum-row span{color:var(--mute)}
+.sum-row b{font-weight:500;color:var(--chrome);text-align:right}
+.review-list{border:1px solid var(--line);border-radius:16px;padding:4px 16px;margin-bottom:16px}.review-list .sum-row:first-child,#sumRows .sum-row:first-child{border-top:0}
+.send{display:grid;gap:10px}
+.send .btn{height:54px;width:100%}
+.btn-wa{background:#25D366;color:#03140A}
+.btn-wa:hover{background:#4BE083}
+.done-pane{text-align:center;padding:40px 20px 30px}
+.done-pane .tick{width:76px;height:76px;margin:0 auto 22px;border-radius:50%;border:1.5px solid var(--blue);position:relative}
+.done-pane .tick::after{content:"";position:absolute;left:27px;top:20px;width:16px;height:30px;border:solid var(--blue);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.done-pane h3{font-size:42px}
+.done-pane p{color:var(--mute);margin:12px auto 22px;max-width:36ch}
+.done-pane .ref{font-family:var(--mono);color:var(--chrome);font-size:14px;letter-spacing:.1em}
+.done-pane .send{max-width:360px;margin:0 auto}
+
+/* reviews */
+.reviews{padding:100px 0 90px}
+.rv-top{display:flex;flex-direction:column;gap:20px}
+.score{display:flex;align-items:flex-end;gap:18px}
+.score b{font-family:var(--serif);font-weight:400;font-size:clamp(110px,30vw,200px);line-height:.8;color:var(--chrome)}
+.score div{padding-bottom:10px;color:var(--mute);font-size:14px}
+.score .stars{font-size:18px;display:block;margin-bottom:6px}
+.quotes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px var(--pad) 10px;scrollbar-width:none}
+.quotes::-webkit-scrollbar{display:none}
+.q{flex:0 0 min(84vw,420px);scroll-snap-align:center;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;background:var(--ink2);display:flex;flex-direction:column;gap:18px}
+.q p{font-family:var(--serif);font-size:24px;line-height:1.22;color:var(--chrome)}
+.q footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13.5px;color:var(--mute)}
+.q footer b{color:var(--text);font-weight:500}
+
+/* visit */
+.visit{padding-top:90px;padding-bottom:120px}
+.visit-grid{display:grid;gap:18px;margin-top:40px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;background:var(--ink2)}
+.card h3{font-size:32px;margin-bottom:12px}
+.card p{color:var(--text)}
+.card .mute{color:var(--mute);font-size:14px}
+.hours{list-style:none;margin-top:6px}
+.hours li{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:15px;font-variant-numeric:tabular-nums}
+.hours li:first-child{border-top:0}
+.hours li.today{color:var(--blue)}
+.hours li.today span::after{content:" · today";font-family:var(--mono);font-size:10px;letter-spacing:.1em}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--panel)}
+.map iframe{width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.6) brightness(.9)}
+.card .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+
+footer.site{border-top:1px solid var(--line);padding:40px 0 calc(110px + env(safe-area-inset-bottom));color:var(--mute);font-size:13px}
+footer.site .wrap{display:flex;flex-direction:column;gap:18px}
+.bigword{font:700 clamp(64px,19vw,250px)/.85 var(--sans);letter-spacing:.06em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);text-align:center;margin:10px 0 20px;user-select:none}
+
+/* mobile bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:1fr 1.25fr;gap:8px;padding:8px;border-radius:999px;background:rgba(13,15,19,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line2);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.mbar.on{transform:none}
+.mbar.hide{transform:translateY(140%)}
+.mbar .btn{height:48px;width:100%}
+
+@media (min-width:700px){
+  .facts{grid-template-columns:repeat(4,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr 1fr}
+  .times{grid-template-columns:repeat(5,1fr)}
+  .veh{grid-template-columns:repeat(3,1fr)}
+  .visit-grid{grid-template-columns:1fr 1fr}
+  .map{grid-column:1/-1;aspect-ratio:21/9}
+}
+@media (min-width:1024px){
+  nav{display:flex}
+  .hcall{display:inline-flex}
+  .hero-media{left:auto;width:58%}
+  .hero-media .panel{right:auto;width:50%}
+  .hero-media .p2{display:block;left:50%;right:0;width:auto}
+  .hero-shade{background:linear-gradient(90deg,var(--ink) 0%,var(--ink) 40%,rgba(7,8,10,.35) 52%,rgba(7,8,10,0) 62%),linear-gradient(180deg,rgba(7,8,10,.5) 0%,rgba(7,8,10,0) 20%,rgba(7,8,10,0) 80%,var(--ink) 100%)}
+  .hero-copy{top:0;right:auto;width:52%;display:flex;flex-direction:column;justify-content:center;padding-bottom:0;padding-top:60px}
+  .hero h1{font-size:clamp(80px,8.4vw,136px)}
+  .hero p.lead{font-size:19px}
+  .wipe-hint{left:71%}
+  .sv-head{flex-direction:row;justify-content:space-between;align-items:flex-end}
+  .sv-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+  .sv-media{display:block;position:sticky;top:110px;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:var(--panel)}
+  .sv-media>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+  .sv-media>.on{opacity:1}
+  .sv-inner{grid-template-columns:1fr}
+  .sv-inner .thumb{display:none}
+  .row button{width:300px}
+  .book .wrap{max-width:1240px}
+  .bk{grid-template-columns:1fr 360px;align-items:start;gap:24px}
+  .summary{display:block;position:sticky;top:100px}
+  .pane{padding:32px 32px 8px}
+  .bk-foot{padding:18px 32px 22px}
+  .days{margin:0 -32px;padding-left:32px;padding-right:32px}
+  .visit-grid{grid-template-columns:1fr 1fr 1.4fr}
+  .map{grid-column:auto;aspect-ratio:auto;min-height:100%}
+  .rv-top{flex-direction:row;justify-content:space-between;align-items:flex-end}
+  .quotes{padding-left:max(var(--pad),calc((100vw - 1440px)/2 + var(--pad)))}
+  .mbar{display:none}
+  footer.site{padding-bottom:40px}
+  footer.site .wrap{flex-direction:row;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){.row,.marquee .track{animation:none}.rv,.line>span{transition:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<header id="hdr">
+  <a href="#top" class="logo" aria-label="Carhub Detailing home"><b>CAR<i>HUB</i></b><span>DETAILING</span></a>
+  <nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></nav>
+  <div class="hbtns">
+    <a class="btn btn-ghost btn-sm hcall" href="tel:+353858206301">085 820 6301</a>
+    <a class="btn btn-blue btn-sm" href="#book">Book</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-media" id="heroMedia">
+    <div class="panel p1"><video src="media/hero.mp4" poster="media/hero-poster.jpg" autoplay muted loop playsinline></video></div>
+    <div class="panel p2"><video src="media/foam.mp4" poster="media/foam-poster.jpg" autoplay muted loop playsinline></video></div>
+    <canvas id="fog" aria-hidden="true"></canvas>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="wipe-hint mono" id="hint">Drag to wipe the glass</div>
+  <div class="hero-copy">
+    <div class="rating"><span class="stars">★★★★★</span> 4.9 from 140 Google reviews</div>
+    <h1 class="split"><span class="line"><span>Showroom</span></span><span class="line"><span>clean, <span class="accent">every</span></span></span><span class="line"><span>time.</span></span></h1>
+    <p class="lead">Professional valeting and detailing at Unit 7, The Square, Ballincollig. Just off Main Street.</p>
+    <div class="ctas">
+      <a class="btn btn-blue" href="#book">Book a slot</a>
+      <a class="btn btn-ghost" href="tel:+353858206301">Call 085 820 6301</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="mq">
+  <span>Full valets</span><span>Interior deep cleans</span><span>Tar removal</span><span>Machine polishing</span><span>Ceramic coating</span><span>Vans welcome</span><span>EV &amp; Tesla care</span><span>Same-day when we can</span>
+</div></div>
+
+<section class="intro wrap">
+  <div class="mono eyebrow rv">Carhub Detailing · Ballincollig</div>
+  <p class="big rv" style="margin-top:22px">Spilt coffee, dog hair, tar, swirls, a van that barely fits the bay. <em>Bring it in.</em> It leaves looking better than the day you collected it.</p>
+  <div class="facts rv">
+    <div class="fact"><b data-count="4.9" data-dec="1">0</b><span>Google rating</span></div>
+    <div class="fact"><b data-count="140">0</b><span>Google reviews</span></div>
+    <div class="fact"><b>6</b><span>Days a week, Mon to Sat</span></div>
+    <div class="fact"><b>€</b><span>Price agreed before we start</span></div>
+  </div>
+</section>
+
+<section class="services wrap" id="services">
+  <div class="sv-head">
+    <div>
+      <div class="mono eyebrow rv">What we do</div>
+      <h2 class="split rv" style="margin-top:18px"><span class="line"><span>The full</span></span><span class="line"><span><span class="accent">service</span> menu.</span></span></h2>
+    </div>
+    <p class="rv">Cars, jeeps, vans and motorbikes. We talk you through the options and the price before a drop of water touches the car.</p>
+  </div>
+  <div class="sv-grid">
+    <div class="sv-list" id="svList"></div>
+    <div class="sv-media" id="svMedia"></div>
+  </div>
+</section>
+
+<section class="band">
+  <video src="media/wheels.mp4" poster="media/wheels-poster.jpg" autoplay muted loop playsinline></video>
+  <div class="copy">
+    <div class="mono eyebrow rv">Every wheel, every arch</div>
+    <h2 class="split rv" style="margin-top:16px"><span class="line"><span>We treat it</span></span><span class="line"><span>like it's <span class="accent">ours.</span></span></span></h2>
+    <p class="rv">No rushing, even on a busy day. Each vehicle gets the time it needs, and you're kept up to date along the way.</p>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="mono eyebrow rv">Our work</div>
+    <h2 class="split rv"><span class="line"><span>Straight from</span></span><span class="line"><span>the <span class="accent">bay.</span></span></span></h2>
+    <p class="rv">Real cars from real customers, photographed at Unit 7. Tap any photo to see it bigger.</p>
+  </div>
+  <div class="rows rv" id="rows"></div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><img alt=""><button type="button">Close</button></div>
+
+<section class="how wrap">
+  <div class="mono eyebrow rv">How it works</div>
+  <h2 class="split rv" style="margin-top:18px"><span class="line"><span>Three steps to</span></span><span class="line"><span>a <span class="accent">gleaming</span> car.</span></span></h2>
+  <div class="steps">
+    <div class="step rv"><div class="k">01</div><h3>Book a slot</h3><p>Pick a service, a day and a drop-off time below, or just ring. Short notice? We'll fit you in the same day when we can.</p></div>
+    <div class="step rv"><div class="k">02</div><h3>Agree the price</h3><p>We look the car over with you, explain what it needs and the products we use, and confirm the price first. No surprise extras.</p></div>
+    <div class="step rv"><div class="k">03</div><h3>Collect it</h3><p>Paint gleaming, glass spotless, cabin fresh. We'll let you know as soon as it's ready.</p></div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="book-head">
+      <div class="mono eyebrow rv">Online booking</div>
+      <h2 class="split rv"><span class="line"><span>Book your</span></span><span class="line"><span><span class="accent">slot</span> in a minute.</span></span></h2>
+      <p class="rv">Choose what you need and when you'd like to drop it in. Your booking comes straight to our phone and we'll text to confirm.</p>
+    </div>
+    <div class="bk rv">
+      <div class="bk-card">
+        <div class="progress" id="prog">
+          <button type="button" data-go="0"><i>01</i><b>Service</b></button>
+          <button type="button" data-go="1"><i>02</i><b>Vehicle</b></button>
+          <button type="button" data-go="2"><i>03</i><b>Day &amp; time</b></button>
+          <button type="button" data-go="3"><i>04</i><b>Details</b></button>
+        </div>
+
+        <div class="pane on" data-pane="0">
+          <h3>What does it need?</h3>
+          <p class="sub">Pick the main job. Not sure? Choose "Advise me" and we'll recommend.</p>
+          <div class="opts" id="optServices"></div>
+          <span class="lbl mono">Add extras (optional)</span>
+          <div class="chips" id="optAddons"></div>
+        </div>
+
+        <div class="pane" data-pane="1">
+          <h3>What are we cleaning?</h3>
+          <p class="sub">Size helps us plan the time in the bay.</p>
+          <div class="opts veh" id="optVehicles"></div>
+          <div class="two" style="margin-top:20px">
+            <div class="field"><label for="fMake">Make &amp; model</label><input id="fMake" autocomplete="off" placeholder="e.g. Toyota Corolla"></div>
+            <div class="field"><label for="fReg">Reg (optional)</label><input id="fReg" autocomplete="off" placeholder="e.g. 211-C-1234" style="text-transform:uppercase"></div>
+          </div>
+        </div>
+
+        <div class="pane" data-pane="2">
+          <h3>When suits you?</h3>
+          <p class="sub">Open Monday to Saturday, 9am to 6pm. Pick a day, then a drop-off time.</p>
+          <div class="days" id="optDays"></div>
+          <span class="lbl mono">Drop-off time</span>
+          <div class="times" id="optTimes"></div>
+          <p class="note" id="timeNote" hidden>Polishing and ceramic coating take most of the day, so these are morning drop-offs.</p>
+        </div>
+
+        <div class="pane" data-pane="3">
+          <h3>Your details</h3>
+          <p class="sub">So we can confirm your slot by text.</p>
+          <div class="two">
+            <div class="field"><label for="fName">Name</label><input id="fName" autocomplete="name" placeholder="Your name"></div>
+            <div class="field"><label for="fPhone">Mobile</label><input id="fPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08X XXX XXXX"></div>
+          </div>
+          <div class="field"><label for="fNotes">Anything we should know? (optional)</label><textarea id="fNotes" placeholder="e.g. coffee spilt on the back seat, dog hair in the boot"></textarea></div>
+        </div>
+
+        <div class="pane" data-pane="4">
+          <h3>Check &amp; send</h3>
+          <p class="sub">Send it on WhatsApp or by text. It goes straight to Carhub's phone.</p>
+          <div class="review-list" id="reviewList"></div>
+          <div class="send">
+            <a class="btn btn-wa" id="sendWa" target="_blank" rel="noopener">Send booking on WhatsApp</a>
+            <a class="btn btn-ghost" id="sendSms">Send as a text message</a>
+          </div>
+          <p class="note">This is a booking request. We'll text back to confirm your slot.</p>
+        </div>
+
+        <div class="pane done-pane" data-pane="5">
+          <div class="tick"></div>
+          <h3>Almost booked</h3>
+          <p id="doneText">Thanks! We'll text you to confirm.</p>
+          <div class="ref" id="doneRef"></div>
+          <div class="send" style="margin-top:22px">
+            <button class="btn btn-blue" type="button" id="addCal">Add to my calendar</button>
+            <button class="btn btn-ghost" type="button" id="newBooking">Make another booking</button>
+          </div>
+        </div>
+
+        <div class="bk-foot" id="bkFoot">
+          <div class="mini" id="mini">Step 1 of 4</div>
+          <div class="btns">
+            <button class="btn btn-ghost btn-sm" type="button" id="back">Back</button>
+            <button class="btn btn-blue btn-sm" type="button" id="next" disabled>Next</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="summary" id="summary">
+        <div class="mono eyebrow">Your booking</div>
+        <h4>Carhub Detailing</h4>
+        <div id="sumRows"></div>
+        <p class="note" style="margin-top:16px">Prefer to talk? Ring <a href="tel:+353858206301" style="color:var(--chrome)">085 820 6301</a>.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap rv-top">
+    <div>
+      <div class="mono eyebrow rv">Reviews</div>
+      <h2 class="split rv" style="margin-top:18px"><span class="line"><span>Cork says it</span></span><span class="line"><span><span class="accent">better</span> than us.</span></span></h2>
+    </div>
+    <div class="score rv"><b data-count="4.9" data-dec="1">0</b><div><span class="stars">★★★★★</span>140 Google reviews</div></div>
+  </div>
+  <div class="quotes" id="quotes"></div>
+</section>
+
+<section class="visit wrap" id="visit">
+  <div class="mono eyebrow rv">Find us</div>
+  <h2 class="split rv" style="margin-top:18px"><span class="line"><span>Just off</span></span><span class="line"><span><span class="accent">Main Street.</span></span></span></h2>
+  <div class="visit-grid">
+    <div class="card rv">
+      <div class="mono status" id="openNow" style="margin-bottom:18px"><span class="dot"></span><span>Open</span></div>
+      <h3>Unit 7, The Square</h3>
+      <p>Ballincollig, Co. Cork<br>P31 DT44</p>
+      <div class="btns">
+        <a class="btn btn-blue btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Carhub+Detailing+Unit+7+The+Square+Ballincollig+Cork+P31+DT44" target="_blank" rel="noopener">Directions</a>
+        <a class="btn btn-ghost btn-sm" href="tel:+353858206301">085 820 6301</a>
+      </div>
+    </div>
+    <div class="card rv">
+      <h3>Opening hours</h3>
+      <ul class="hours" id="hours"></ul>
+    </div>
+    <div class="map rv"><iframe title="Map to Carhub Detailing" loading="lazy" src="https://maps.google.com/maps?q=51.8871214,-8.5906943&z=16&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="bigword" aria-hidden="true">CARHUB</div>
+  <div class="wrap">
+    <div>Carhub Detailing · Professional detailing &amp; valets · Unit 7, The Square, Ballincollig, Cork P31 DT44</div>
+    <div><a href="tel:+353858206301">085 820 6301</a> · Mon–Sat 9am–6pm</div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn-ghost" href="tel:+353858206301">Call</a>
+  <a class="btn btn-blue" href="#book">Book a slot</a>
+</div>
+
+<script>
+const PHONE='353858206301';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+
+/* ---------- data ---------- */
+const SERVICES=[
+ {id:'wash',name:'Wash & Vacuum',short:'Hand wash, dry and a proper hoover.',media:'media/work-10.jpg',
+  text:'The quick refresh. A careful hand wash and dry outside, a thorough hoover and wipe-down inside.',
+  list:['Hand wash and dry','Wheels and tyres cleaned','Full hoover, mats included','Dash and console wiped down']},
+ {id:'full',name:'Full Valet',short:'Inside and out, top to bottom.',media:'media/work-05.jpg',
+  text:'Our most-booked job. Every surface inside and out, finished to a standard you\'d expect from a showroom.',
+  list:['Snow foam and hand wash','Wheels, tyres and arches','Glass inside and out','Seats, carpets, boot and door shuts','Interior plastics cleaned and dressed']},
+ {id:'interior',name:'Interior Deep Clean',short:'Spills, stains, pet hair and smells.',media:'media/interior.mp4',
+  text:'Spilt coffee, baby snacks, dog hair or a fuel smell that won\'t shift. We shampoo, extract and steam until it\'s gone.',
+  list:['Seat and carpet shampoo','Stain and spill removal','Pet hair removal','Odour treatment','Leather cleaned and fed']},
+ {id:'decon',name:'Decontamination & Tar Removal',short:'Paint that feels smooth again.',media:'media/foam.mp4',
+  text:'Road tar, iron fallout and grime bond to paint. We lift it all off safely so the finish feels glass-smooth again.',
+  list:['Snow foam pre-wash','Tar and glue removal','Iron fallout remover','Paint left smooth to the touch']},
+ {id:'polish',name:'Machine Polish & Wax',short:'Swirls out, deep gloss in.',media:'media/polish.mp4',full:true,
+  text:'A compound and polish takes out swirls, haze and dullness, then wax seals in a deep, wet-look gloss.',
+  list:['Paint inspected under light','Machine compound and polish','Wax protection','Trims and tyres dressed']},
+ {id:'ceramic',name:'Ceramic Coating',short:'Long-lasting gloss and protection.',media:'media/work-02.jpg',full:true,
+  text:'For cars and motorbikes. The paint is prepped and corrected, then coated for a hard-wearing gloss that makes washing easy.',
+  list:['Full decontamination and prep','Paint correction first','Ceramic coating applied','Cars, jeeps and motorbikes']},
+ {id:'van',name:'Vans & Big Vehicles',short:'If it fits the bay, we\'ll clean it.',media:'media/work-13.jpg',
+  text:'Work vans, jeeps and 7-seaters. Big van? We\'ll make sure it gets in and comes out immaculate.',
+  list:['Vans, jeeps and MPVs','Cab interior valets','Exterior wash and decon','Short notice when we can']},
+ {id:'ev',name:'EV & Tesla Care',short:'Gentle, EV-savvy detailing.',media:'media/work-11.jpg',
+  text:'Electric cars need a little know-how. Customers trust us with their Teslas for paint, glass and spotless cabins.',
+  list:['Safe wash for EV paint and trims','Glass and screens spotless','Interior cleaned and protected']}
+];
+const BOOK_SERVICES=[...SERVICES.filter(s=>s.id!=='van'&&s.id!=='ev').map(s=>({id:s.id,name:s.name,short:s.short,full:!!s.full})),
+  {id:'nct',name:'NCT Valet',short:'Test coming up? Short notice is fine.'},
+  {id:'advise',name:'Not sure — advise me',short:'Tell us the problem, we\'ll recommend the job.'}];
+const ADDONS=['Pet hair removal','Seat shampoo','Tar removal','Odour treatment'];
+const VEHICLES=[['Small car','Fiesta, Yaris, Polo'],['Hatch / saloon','Golf, Corolla, 3 Series'],['SUV / jeep','Qashqai, X5, Tiguan'],['7-seater / MPV','Galaxy, Sharan, Kodiaq'],['Van','Transit, Vivaro, Caddy'],['Motorbike','Any size']];
+const QUOTES=[
+ ['I went to Carhub after dropping coffee in the car. They were able to fit me in the same day… both the interior and exterior looked amazing.','Samantha O\'Herlihy','1 week ago'],
+ ['Brought the Tesla in and honestly it came back looking better than the day I collected it. Paintwork gleaming, not a mark on the interior.','Slavyan S.','3 months ago'],
+ ['Very informative with the valeting knowledge, they explain what they\'re doing and the products being used… their attention to detail is exquisite.','Jacinta F.','2 months ago'],
+ ['It\'s a big van and barely fits in the wash bay. But the lads made sure it got in and it\'s now immaculate. Reasonable price too.','Ian C.','3 months ago'],
+ ['They ceramic coated both my Renault Austral and my Honda motorcycle, and the results are unbelievable… like a brand new showroom car.','George D.','6 months ago'],
+ ['Boyan discussed the options and price beforehand and fitted me in the next day. Will be returning.','Danielle P.','6 months ago'],
+ ['The interior was covered in dog hair, spilt coffee and split baby snacks. When I got it back, it was as good as new and even had that new car smell.','Emma M.','1 year ago'],
+ ['Recently got a new car detail on my new Mini… seriously passionate about attention to detail and customer satisfaction. Transparent pricing.','Cian O\'Sullivan','3 weeks ago']
+];
+const HOURS=[['Sunday',null],['Monday',[9,18]],['Tuesday',[9,18]],['Wednesday',[9,18]],['Thursday',[9,18]],['Friday',[9,18]],['Saturday',[9,18]]];
+
+/* ---------- header / bar ---------- */
+const hdr=$('#hdr'), mbar=$('#mbar');
+function onScroll(){const y=scrollY;hdr.classList.toggle('solid',y>40);mbar.classList.toggle('on',y>innerHeight*.6);
+  const b=$('#book').getBoundingClientRect();mbar.classList.toggle('hide',b.top<innerHeight*.5&&b.bottom>innerHeight*.5);}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---------- marquee dup ---------- */
+$('#mq').innerHTML+= $('#mq').innerHTML;
+
+/* ---------- services ---------- */
+const svList=$('#svList'), svMedia=$('#svMedia');
+function mediaEl(src,cls){if(src.endsWith('.mp4'))return `<video class="${cls}" src="${src}" muted loop playsinline preload="none" poster="${src.replace('.mp4','-poster.jpg')}"></video>`;return `<img class="${cls}" src="${src}" alt="" loading="lazy">`;}
+SERVICES.forEach((s,i)=>{
+  svList.insertAdjacentHTML('beforeend',`<div class="sv rv${i===0?' open':''}" data-i="${i}">
+   <button class="sv-row" type="button" aria-expanded="${i===0}"><span class="n">0${i+1}</span><h3>${s.name}</h3><span class="pm"></span></button>
+   <div class="sv-body"><div><div class="sv-inner"><div class="thumb">${mediaEl(s.media,'')}</div><p>${s.text}</p><ul>${s.list.map(l=>`<li>${l}</li>`).join('')}</ul>
+   <a class="btn btn-ghost btn-sm" href="#book" data-book="${['van','ev'].includes(s.id)?'full':s.id}">Book this</a></div></div></div></div>`);
+  svMedia.insertAdjacentHTML('beforeend',mediaEl(s.media,i===0?'on':''));
+});
+function openSv(i){$$('.sv').forEach((el,j)=>{const on=j===i&&!(el.classList.contains('open')&&matchMedia('(max-width:1023px)').matches&&el._clicked);el.classList.toggle('open',j===i);el.querySelector('.sv-row').setAttribute('aria-expanded',j===i);});
+  [...svMedia.children].forEach((m,j)=>{m.classList.toggle('on',j===i);if(m.tagName==='VIDEO'){j===i?m.play().catch(()=>{}):m.pause();}});
+  $$('.sv').forEach((el,j)=>{const v=el.querySelector('.thumb video');if(v){j===i?v.play().catch(()=>{}):v.pause();}});}
+$$('.sv-row').forEach((b,i)=>{b.addEventListener('click',()=>{const el=b.parentElement;if(el.classList.contains('open')&&innerWidth<1024){el.classList.remove('open');b.setAttribute('aria-expanded',false);return;}openSv(i);});
+  b.addEventListener('mouseenter',()=>{if(innerWidth>=1024)openSv(i);});});
+
+/* ---------- work gallery ---------- */
+const imgs=Array.from({length:18},(_,i)=>`media/work-${String(i+1).padStart(2,'0')}.jpg`);
+const r1=imgs.slice(0,9), r2=imgs.slice(9);
+const rowHTML=(arr,rev)=>`<div class="row${rev?' rev':''}">${[...arr,...arr].map(s=>`<button type="button" data-src="${s}"><img src="${s}" alt="Car detailed at Carhub, Ballincollig" loading="lazy"></button>`).join('')}</div>`;
+$('#rows').innerHTML=rowHTML(r1)+rowHTML(r2,true);
+const lb=$('#lb');
+$('#rows').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lb.querySelector('img').src=b.dataset.src;lb.classList.add('on');});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+
+/* ---------- quotes ---------- */
+$('#quotes').innerHTML=QUOTES.map(q=>`<article class="q"><span class="stars">★★★★★</span><p>“${q[0]}”</p><footer><b>${q[1]}</b><span>${q[2]}</span></footer></article>`).join('');
+
+/* ---------- hours + open now ---------- */
+function irelandNow(){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Dublin',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  const g=t=>p.find(x=>x.type===t).value;const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));return {wd,h:+g('hour')%24,m:+g('minute')};}
+(function(){const n=irelandNow();const order=[1,2,3,4,5,6,0];
+  $('#hours').innerHTML=order.map(d=>`<li class="${d===n.wd?'today':''}"><span>${HOURS[d][0]}</span><b style="font-weight:500">${HOURS[d][1]?'9am – 6pm':'Closed'}</b></li>`).join('');
+  const t=n.h+n.m/60, hr=HOURS[n.wd][1], open=hr&&t>=hr[0]&&t<hr[1];
+  let msg;if(open){msg=`Open now · until 6pm`;}else{let d=n.wd,add=0;if(hr&&t<hr[0]){msg='Closed · opens 9am today';}else{do{d=(d+1)%7;add++;}while(!HOURS[d][1]);msg=`Closed · opens 9am ${add===1?'tomorrow':HOURS[d][0]}`;}}
+  $('#openNow').innerHTML=`<span class="dot${open?'':' closed'}"></span><span>${msg}</span>`;})();
+
+/* ---------- reveals + counters ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+  e.target.querySelectorAll?.('[data-count]').forEach(countUp); if(e.target.dataset.count)countUp(e.target);}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('.rv,.split').forEach(el=>io.observe(el));
+function countUp(el){if(el._done)return;el._done=1;const to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),D=1600;
+  (function f(t){const k=Math.max(0,Math.min(1,(t-t0)/D)),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(f);})(t0);}
+setTimeout(()=>$('.hero .split').classList.add('in'),60);
+
+/* ---------- hero fog (wipe the glass) ---------- */
+(function(){
+  const c=$('#fog'),ctx=c.getContext('2d'),host=$('#heroMedia'),hint=$('#hint');let W,H,last=null,wiped=0,auto=true;
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function paintFog(alpha){
+    const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,`rgba(176,192,210,${alpha})`);g.addColorStop(1,`rgba(120,138,160,${alpha})`);
+    ctx.globalCompositeOperation='source-over';ctx.fillStyle=g;ctx.fillRect(0,0,W,H);}
+  function droplets(n){ctx.globalCompositeOperation='destination-out';
+    for(let i=0;i<n;i++){const x=Math.random()*W,y=Math.random()*H,r=Math.random()*3.2+.6;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fillStyle='rgba(0,0,0,.75)';ctx.fill();}
+    ctx.globalCompositeOperation='source-over';
+    for(let i=0;i<n/3;i++){const x=Math.random()*W,y=Math.random()*H,r=Math.random()*1.6+.4;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fillStyle='rgba(255,255,255,.55)';ctx.fill();}}
+  function size(){const r=host.getBoundingClientRect();W=c.width=Math.round(r.width);H=c.height=Math.round(r.height);paintFog(.62);droplets(Math.round(W*H/900));}
+  size();addEventListener('resize',()=>{if(Math.abs(host.getBoundingClientRect().width-W)>40)size();});
+  function wipe(x,y,px,py,rad){ctx.globalCompositeOperation='destination-out';ctx.lineCap='round';ctx.lineJoin='round';
+    const steps=Math.max(1,Math.hypot(x-px,y-py)/6);for(let i=0;i<=steps;i++){const ix=px+(x-px)*i/steps,iy=py+(y-py)*i/steps;
+      const g=ctx.createRadialGradient(ix,iy,0,ix,iy,rad);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(.6,'rgba(0,0,0,.9)');g.addColorStop(1,'rgba(0,0,0,0)');
+      ctx.fillStyle=g;ctx.fillRect(ix-rad,iy-rad,rad*2,rad*2);}
+    ctx.globalCompositeOperation='source-over';}
+  const rad=()=>Math.max(46,Math.min(W,H)*.09);
+  function pos(e){const r=c.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];}
+  c.addEventListener('pointermove',e=>{const [x,y]=pos(e);if(e.pointerType==='mouse'||e.buttons||e.pressure>0){auto=false;wipe(x,y,last?last[0]:x,last?last[1]:y,rad());last=[x,y];if(++wiped>8)hint.classList.add('gone');}});
+  c.addEventListener('pointerleave',()=>last=null);c.addEventListener('pointerup',()=>last=null);
+  c.addEventListener('touchmove',e=>{const t=e.touches[0];const [x,y]=pos(t);auto=false;wipe(x,y,last?last[0]:x,last?last[1]:y,rad());last=[x,y];if(++wiped>8)hint.classList.add('gone');},{passive:true});
+  c.addEventListener('touchend',()=>last=null);
+  // auto squeegee sweep on load
+  if(reduce){ctx.clearRect(0,0,W,H);hint.classList.add('gone');return;}
+  let t0=null;const path=t=>{const k=t;return [W*(.06+.88*k), H*(.2+.08*Math.sin(k*Math.PI*2))];};
+  function sweep(ts){if(!t0)t0=ts;const k=Math.min(1,(ts-t0)/1800);const p=path(k),pp=path(Math.max(0,k-.02));wipe(p[0],p[1],pp[0],pp[1],rad()*1.3);
+    const q=[W-p[0],p[1]+H*.16],qq=[W-pp[0],pp[1]+H*.16];wipe(q[0],q[1],qq[0],qq[1],rad()*1.1);if(k<1)requestAnimationFrame(sweep);}
+  setTimeout(()=>requestAnimationFrame(sweep),900);
+  // fog slowly returns
+  let lastF=0;function regrow(ts){if(ts-lastF>120){lastF=ts;const vis=host.getBoundingClientRect().bottom>0;if(vis)paintFog(.006);}requestAnimationFrame(regrow);}
+  requestAnimationFrame(regrow);
+  setTimeout(()=>{if(auto)hint.classList.remove('gone')},2800);
+})();
+
+/* ---------- booking ---------- */
+const B={service:null,addons:[],vehicle:null,make:'',reg:'',date:null,time:null,name:'',phone:'',notes:''};
+let step=0, ref='';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const fmtDate=d=>`${DOW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}`;
+const fmtTime=m=>{const h=Math.floor(m/60),mm=m%60;return `${h>12?h-12:h}:${String(mm).padStart(2,'0')}${h>=12?'pm':'am'}`;};
+
+$('#optServices').innerHTML=BOOK_SERVICES.map(s=>`<button type="button" class="opt" data-v="${s.id}"><b>${s.name}</b><span>${s.short}</span></button>`).join('');
+$('#optAddons').innerHTML=ADDONS.map(a=>`<button type="button" class="chip" data-v="${a}">${a}</button>`).join('');
+$('#optVehicles').innerHTML=VEHICLES.map(v=>`<button type="button" class="opt" data-v="${v[0]}"><b>${v[0]}</b><span>${v[1]}</span></button>`).join('');
+
+function svc(){return BOOK_SERVICES.find(s=>s.id===B.service);}
+function selectService(id){B.service=id;$$('#optServices .opt').forEach(o=>o.classList.toggle('sel',o.dataset.v===id));
+  if(B.time!=null&&!slotOk(B.date,B.time))B.time=null;renderTimes();update();}
+$('#optServices').addEventListener('click',e=>{const o=e.target.closest('.opt');if(o)selectService(o.dataset.v);});
+$('#optAddons').addEventListener('click',e=>{const o=e.target.closest('.chip');if(!o)return;const v=o.dataset.v;
+  B.addons=B.addons.includes(v)?B.addons.filter(a=>a!==v):[...B.addons,v];o.classList.toggle('sel');update();});
+$('#optVehicles').addEventListener('click',e=>{const o=e.target.closest('.opt');if(!o)return;B.vehicle=o.dataset.v;
+  $$('#optVehicles .opt').forEach(x=>x.classList.toggle('sel',x===o));update();});
+[['#fMake','make'],['#fReg','reg'],['#fName','name'],['#fPhone','phone'],['#fNotes','notes']].forEach(([s,k])=>$(s).addEventListener('input',e=>{B[k]=e.target.value.trim();update();}));
+
+// days: next 21 open days
+function dublinToday(){const n=irelandNow();const d=new Date();d.setHours(0,0,0,0);return {d,n};}
+const {d:today}=dublinToday();
+const days=[];for(let i=0;days.length<18&&i<30;i++){const d=new Date(today);d.setDate(d.getDate()+i);if(HOURS[d.getDay()][1])days.push(d);}
+$('#optDays').innerHTML=days.map((d,i)=>{const isToday=d.getTime()===today.getTime();const tm=new Date(today);tm.setDate(tm.getDate()+1);
+  const lab=isToday?'Today':(d.getTime()===tm.getTime()?'Tomorrow':MON[d.getMonth()]);return `<button type="button" class="day" data-i="${i}"><i>${DOW[d.getDay()].toUpperCase()}</i><b>${d.getDate()}</b><small>${lab}</small></button>`;}).join('');
+$('#optDays').addEventListener('click',e=>{const o=e.target.closest('.day');if(!o)return;B.date=days[+o.dataset.i];
+  $$('.day').forEach(x=>x.classList.toggle('sel',x===o));if(B.time!=null&&!slotOk(B.date,B.time))B.time=null;renderTimes();update();});
+function slotsFor(){const full=svc()&&svc().full;const arr=[];for(let m=9*60;m<=(full?10*60+30:16*60);m+=30)arr.push(m);return arr;}
+function slotOk(d,m){if(!d)return false;if(!slotsFor().includes(m))return false;if(d.getTime()===today.getTime()){const n=irelandNow();return m>=n.h*60+n.m+60;}return true;}
+function renderTimes(){const box=$('#optTimes');$('#timeNote').hidden=!(svc()&&svc().full);
+  if(!B.date){box.innerHTML=`<p class="note" style="grid-column:1/-1;margin:0">Pick a day first.</p>`;return;}
+  const s=slotsFor();const any=s.some(m=>slotOk(B.date,m));
+  box.innerHTML=any?s.map(m=>`<button type="button" class="time${B.time===m?' sel':''}" data-m="${m}" ${slotOk(B.date,m)?'':'disabled'}>${fmtTime(m)}</button>`).join('')
+    :`<p class="note" style="grid-column:1/-1;margin:0">No drop-off times left today for this service. Pick another day, or ring us and we'll try to squeeze you in.</p>`;}
+$('#optTimes').addEventListener('click',e=>{const o=e.target.closest('.time');if(!o||o.disabled)return;B.time=+o.dataset.m;renderTimes();update();});
+renderTimes();
+
+const valid=[()=>!!B.service,()=>!!B.vehicle,()=>B.date&&B.time!=null&&slotOk(B.date,B.time),()=>B.name.length>1&&B.phone.replace(/\D/g,'').length>=7];
+function rows(){const s=svc();return [
+  ['Service',s?s.name+(B.addons.length?` + ${B.addons.join(', ')}`:''):'—'],
+  ['Vehicle',B.vehicle?B.vehicle+(B.make?` · ${B.make}`:'')+(B.reg?` · ${B.reg.toUpperCase()}`:''):'—'],
+  ['Drop-off',B.date&&B.time!=null?`${fmtDate(B.date)}, ${fmtTime(B.time)}`:(B.date?fmtDate(B.date):'—')],
+  ['Name',B.name||'—'],['Mobile',B.phone||'—']];}
+function message(){const s=svc();let t=`Hi Carhub, I'd like to book:\n\n• Service: ${s.name}${B.addons.length?` (+ ${B.addons.join(', ')})`:''}\n• Vehicle: ${B.vehicle}${B.make?` – ${B.make}`:''}${B.reg?`, ${B.reg.toUpperCase()}`:''}\n• Drop-off: ${fmtDate(B.date)} at ${fmtTime(B.time)}\n• Name: ${B.name}\n• Mobile: ${B.phone}`;
+  if(B.notes)t+=`\n• Notes: ${B.notes}`;return t+`\n\nRef: ${ref}\n(Sent from carhub website)`;}
+function makeRef(){const d=B.date;return `CH-${String(d.getDate()).padStart(2,'0')}${String(d.getMonth()+1).padStart(2,'0')}-${Math.random().toString(36).slice(2,5).toUpperCase()}`;}
+
+function update(){
+  $$('.pane').forEach(p=>p.classList.toggle('on',+p.dataset.pane===step));
+  $$('#prog button').forEach((b,i)=>{b.classList.toggle('cur',i===step||(step>=4&&i===3));b.classList.toggle('done',i<step&&valid[i]());b.disabled=i>step&&!valid.slice(0,i).every(f=>f());});
+  const r=rows();$('#sumRows').innerHTML=r.map(x=>`<div class="sum-row"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
+  const next=$('#next'),back=$('#back'),foot=$('#bkFoot');
+  foot.style.display=step>=4?(step===4?'flex':'none'):'flex';
+  back.style.visibility=step===0?'hidden':'visible';
+  next.style.display=step>=4?'none':'';
+  next.disabled=!valid[step]?.();
+  next.textContent=step===3?'Review booking':'Next';
+  const bits=[svc()?.name,B.vehicle,B.date&&B.time!=null?`${fmtDate(B.date)} ${fmtTime(B.time)}`:null].filter(Boolean);
+  $('#mini').textContent=step<4?(bits.length?bits.join(' · '):`Step ${step+1} of 4`):'Nearly done';
+  if(step===4){if(!ref)ref=makeRef();$('#reviewList').innerHTML=r.concat(B.notes?[['Notes',B.notes]]:[]).map(x=>`<div class="sum-row"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
+    const m=encodeURIComponent(message());$('#sendWa').href=`https://wa.me/${PHONE}?text=${m}`;$('#sendSms').href=`sms:+${PHONE}?&body=${m}`;}
+}
+function go(n){step=n;update();const card=$('.bk-card').getBoundingClientRect();if(card.top<0||card.top>innerHeight*.4)scrollTo({top:scrollY+card.top-90,behavior:'smooth'});}
+$('#next').addEventListener('click',()=>{if(valid[step]())go(step+1);});
+$('#back').addEventListener('click',()=>{if(step>0)go(step-1);});
+$('#prog').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)go(+b.dataset.go);});
+function sent(){localStorage.setItem('carhub-last-booking',JSON.stringify({...B,date:B.date.toISOString(),ref}));
+  $('#doneText').textContent=`Thanks ${B.name.split(' ')[0]}! Just tap send in the message that opened. Once your request for ${fmtDate(B.date)} at ${fmtTime(B.time)} reaches us, we'll text ${B.phone} to confirm.`;
+  $('#doneRef').textContent=`Ref ${ref}`;setTimeout(()=>go(5),400);}
+$('#sendWa').addEventListener('click',sent);$('#sendSms').addEventListener('click',sent);
+$('#addCal').addEventListener('click',()=>{const d=B.date,s=new Date(d);s.setHours(Math.floor(B.time/60),B.time%60);const e=new Date(s.getTime()+60*60*1000);
+  const f=x=>`${x.getFullYear()}${String(x.getMonth()+1).padStart(2,'0')}${String(x.getDate()).padStart(2,'0')}T${String(x.getHours()).padStart(2,'0')}${String(x.getMinutes()).padStart(2,'0')}00`;
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Carhub Detailing//Booking//EN','BEGIN:VEVENT',`UID:${ref}@carhub`,`DTSTART;TZID=Europe/Dublin:${f(s)}`,`DTEND;TZID=Europe/Dublin:${f(e)}`,
+   `SUMMARY:Carhub Detailing – ${svc().name}`,'LOCATION:Unit 7 The Square\\, Ballincollig\\, Cork P31 DT44',`DESCRIPTION:Drop-off for ${svc().name}. Ref ${ref}. Call 085 820 6301 to change.`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='carhub-booking.ics';a.click();});
+$('#newBooking').addEventListener('click',()=>{Object.assign(B,{service:null,addons:[],vehicle:null,date:null,time:null,notes:''});ref='';
+  $$('.opt.sel,.chip.sel,.day.sel').forEach(x=>x.classList.remove('sel'));$('#fNotes').value='';renderTimes();go(0);});
+// "Book this" buttons preselect
+document.addEventListener('click',e=>{const a=e.target.closest('[data-book]');if(a){selectService(a.dataset.book);if(step!==0)step=0;update();}});
+update();
+</script>
+</body>
+</html>
