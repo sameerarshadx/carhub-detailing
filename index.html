@@ -107,10 +107,11 @@ nav a:hover{color:var(--chrome)}
   linear-gradient(100deg,#9C8264,#7A6448 40%,#A88B68 70%,#806A4E);
   -webkit-background-clip:text;background-clip:text;filter:blur(.5px)}
 .mword .clean{position:absolute;inset:0;display:block;color:transparent;background:linear-gradient(100deg,#fff 0%,#dfe8f3 38%,#9fc6ff 52%,#ffffff 64%,#c9d6e6 100%);background-size:220% 100%;background-position:calc(100% - var(--p,0) * 100%) 0;
-  -webkit-background-clip:text;background-clip:text;clip-path:inset(-10% calc(100% - var(--p,0) * 100%) -20% -2%)}
+  -webkit-background-clip:text;background-clip:text;clip-path:inset(-10% calc(100% - var(--p,0) * 100%) -30% -2%)}
 .mword .blade{position:absolute;top:-8%;bottom:-14%;left:calc(var(--p,0) * 100%);width:3px;margin-left:-1px;border-radius:3px;background:linear-gradient(180deg,transparent,#BFE0FF 15%,#fff 50%,#BFE0FF 85%,transparent);
   box-shadow:0 0 18px 4px rgba(94,168,255,.55),0 0 2px #fff;opacity:calc(min(1, var(--p,0) * 8) * min(1, (1 - var(--p,0)) * 8));pointer-events:none}
 .mword .blade::after{content:"";position:absolute;top:10%;bottom:10%;right:3px;width:44px;background:linear-gradient(90deg,transparent,rgba(160,205,255,.07));}
+.mword .dirty,.mword .clean{padding-bottom:.2em;margin-bottom:-.2em}
 .mfix{grid-column:2;display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s}
 .mfix::before{content:"";width:18px;height:1px;background:currentColor}
 .mrow.fixed .mfix{opacity:1;transform:none}
