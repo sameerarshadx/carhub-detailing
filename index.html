@@ -185,6 +185,54 @@ nav a:hover{color:var(--chrome)}
 .step h3{font-size:34px;margin:14px 0 10px}
 .step p{color:var(--mute);font-size:15px}
 
+/* polish game */
+.game{padding-top:100px;padding-bottom:100px;background:linear-gradient(180deg,var(--ink),#0A0D12 50%,var(--ink))}
+.game-grid{display:grid;gap:26px}
+.game-copy p.lead2{color:var(--mute);max-width:42ch;margin-top:14px}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.stg{border:1px solid var(--line2);border-radius:14px;padding:10px 12px 12px;position:relative;overflow:hidden;transition:border-color .3s,opacity .3s;opacity:.5}
+.stg i{display:block;font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mute)}
+.stg b{display:block;font-weight:600;font-size:14px;color:var(--chrome);margin-top:2px}
+.stg .bar{position:absolute;left:0;bottom:0;height:3px;width:calc(var(--g,0)*100%);background:var(--blue);transition:width .25s}
+.stg.on{opacity:1;border-color:var(--blue)}
+.stg.done{opacity:1}
+.stg.done b::after{content:"  ✓";color:var(--blue)}
+.ghint{margin-top:14px;font-size:15px;color:var(--text);min-height:3em}
+.gstats{display:flex;gap:26px;margin-top:6px}
+.gstats div span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mute);text-transform:uppercase}
+.gstats div b{display:block;font-family:var(--serif);font-weight:400;font-size:40px;color:var(--chrome);line-height:1.1;font-variant-numeric:tabular-nums}
+.panel-wrap{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#120808;border:1px solid var(--line2);touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.panel-wrap.playing{touch-action:none;cursor:none}
+.panel-wrap canvas{position:absolute;inset:0;width:100%;height:100%;transition:opacity .9s}
+.panel-wrap canvas.gone{opacity:0}
+.tool{position:absolute;left:0;top:0;pointer-events:none;opacity:0;transition:opacity .2s;z-index:6;will-change:transform}
+.panel-wrap.playing.hover .tool{opacity:1}
+.tool .mitt{width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#e9eef6 40%,#c7d3e2 70%);box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 -8px 18px rgba(0,0,0,.12);
+  -webkit-mask:radial-gradient(circle,#000 62%,transparent 63%),radial-gradient(circle at 50% 50%,#000 0 0);opacity:.9;
+  background-image:radial-gradient(circle at 20% 30%,#fff 0 6px,transparent 7px),radial-gradient(circle at 60% 20%,#fff 0 8px,transparent 9px),radial-gradient(circle at 75% 60%,#fff 0 7px,transparent 8px),radial-gradient(circle at 35% 70%,#fff 0 9px,transparent 10px),radial-gradient(circle at 50% 45%,#f4f7fb,#dfe6ef)}
+.tool .clay{width:70px;height:44px;margin:-22px 0 0 -35px;border-radius:14px;background:linear-gradient(160deg,#9fc3ff,#4f86e6);box-shadow:0 10px 24px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.4)}
+.tool .pad{width:104px;height:104px;margin:-52px 0 0 -52px;border-radius:50%;position:relative;box-shadow:0 12px 30px rgba(0,0,0,.55)}
+.tool .pad::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(#ff8a3d 0 10deg,#ff9f5c 10deg 20deg);animation:spin .22s linear infinite}
+.tool .pad::after{content:"";position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle,#333,#111);box-shadow:inset 0 0 0 3px #555}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tool>div{display:none}
+.tool[data-t="0"] .mitt,.tool[data-t="1"] .clay,.tool[data-t="2"] .pad{display:block}
+.g-start,.g-end{position:absolute;inset:0;z-index:8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(circle at 50% 50%,rgba(7,8,10,.35),rgba(7,8,10,.82));transition:opacity .5s}
+.g-start h3,.g-end h3{font-size:clamp(38px,9vw,64px)}
+.g-start p,.g-end p{color:var(--text);margin:10px auto 22px;max-width:30ch}
+.g-end{opacity:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,8,10,0) 55%,rgba(7,8,10,.92) 100%);justify-content:flex-end;padding-bottom:22px}
+.g-end h3{font-size:clamp(32px,7vw,48px)}
+.g-end p{font-size:14.5px;margin:6px auto 14px}
+.g-end .btn{height:44px;padding:0 18px;font-size:14px}
+.g-end.on{opacity:1;pointer-events:auto}
+.g-end .btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.g-start.off{opacity:0;pointer-events:none}
+.shine{position:absolute;inset:-20%;z-index:5;pointer-events:none;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.0) 44%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 56%,transparent 60%);transform:translateX(-100%);opacity:0}
+.shine.go{animation:shine 1.6s cubic-bezier(.3,.6,.2,1) forwards}
+@keyframes shine{0%{transform:translateX(-90%);opacity:1}100%{transform:translateX(90%);opacity:1}}
+.toast{position:absolute;left:50%;top:18px;transform:translate(-50%,-10px);z-index:7;background:rgba(7,8,10,.8);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:13px;color:var(--chrome);opacity:0;transition:all .4s;white-space:nowrap;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
 /* booking */
 .book{padding:100px 0 110px;background:radial-gradient(120% 70% at 50% 0%,rgba(94,168,255,.10),transparent 60%),var(--ink)}
 .book-head{display:flex;flex-direction:column;gap:16px;margin-bottom:34px}
@@ -312,6 +360,8 @@ footer.site .wrap{display:flex;flex-direction:column;gap:18px}
   .map{grid-column:1/-1;aspect-ratio:21/9}
 }
 @media (min-width:1024px){
+  .game-grid{grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+  .panel-wrap{aspect-ratio:4/5;max-height:82vh;justify-self:end;width:100%;max-width:620px}
   nav{display:flex}
   .hcall{display:inline-flex}
   .hero-media{left:auto;width:58%}
@@ -439,6 +489,31 @@ footer.site .wrap{display:flex;flex-direction:column;gap:18px}
     <div class="step rv"><div class="k">01</div><h3>Book a slot</h3><p>Pick a service, a day and a drop-off time below, or just ring. Short notice? We'll fit you in the same day when we can.</p></div>
     <div class="step rv"><div class="k">02</div><h3>Agree the price</h3><p>We look the car over with you, explain what it needs and the products we use, and confirm the price first. No surprise extras.</p></div>
     <div class="step rv"><div class="k">03</div><h3>Collect it</h3><p>Paint gleaming, glass spotless, cabin fresh. We'll let you know as soon as it's ready.</p></div>
+  </div>
+</section>
+
+<section class="game wrap" id="game">
+  <div class="game-grid">
+    <div class="game-copy">
+      <div class="mono eyebrow rv">Detail it yourself</div>
+      <h2 class="split rv" style="margin-top:18px"><span class="line"><span>Your turn</span></span><span class="line"><span>on the <span class="accent">polisher.</span></span></span></h2>
+      <p class="lead2 rv">Three real detailing steps on a very dirty classic. Wash, decontaminate, polish. How fast can you get it to a showroom shine?</p>
+      <div class="stages rv" id="stages">
+        <div class="stg on" data-s="0"><i>01</i><b>Wash</b><span class="bar"></span></div>
+        <div class="stg" data-s="1"><i>02</i><b>Tar off</b><span class="bar"></span></div>
+        <div class="stg" data-s="2"><i>03</i><b>Polish</b><span class="bar"></span></div>
+      </div>
+      <p class="ghint rv" id="ghint">Tap start, then scrub the mud off with the wash mitt.</p>
+      <div class="gstats rv"><div><span>Time</span><b id="gTime">0:00</b></div><div><span>Your best</span><b id="gBest">—</b></div></div>
+    </div>
+    <div class="panel-wrap rv" id="panel">
+      <canvas id="cBase"></canvas><canvas id="cHaze"></canvas><canvas id="cTar"></canvas><canvas id="cMud"></canvas><canvas id="cFx"></canvas>
+      <div class="shine" id="shine"></div>
+      <div class="toast" id="toast"></div>
+      <div class="tool" id="tool" data-t="0"><div class="mitt"></div><div class="clay"></div><div class="pad"></div></div>
+      <div class="g-start" id="gStart"><h3>Ready?</h3><p>Drag your finger or mouse over the paint. The clock starts on your first stroke.</p><button class="btn btn-blue" type="button" id="gGo">Start detailing</button></div>
+      <div class="g-end" id="gEnd"><h3>Showroom finish.</h3><p id="gEndText"></p><div class="btns"><a class="btn btn-blue" href="#book">Book the real thing</a><button class="btn btn-ghost" type="button" id="gAgain">Play again</button></div></div>
+    </div>
   </div>
 </section>
 
@@ -809,6 +884,86 @@ update();
   function tick(){const vh=innerHeight;rows.forEach(r=>{const t=r.getBoundingClientRect().top;
     let p=reduce?1:(vh*.82-t)/(vh*.32);p=Math.max(0,Math.min(1,p));r.style.setProperty('--p',p.toFixed(4));r.classList.toggle('fixed',p>.97);});}
   addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();})();
+
+/* ---------- polish game ---------- */
+(function(){
+  const panel=$('#panel');if(!panel)return;
+  const C={base:$('#cBase'),haze:$('#cHaze'),tar:$('#cTar'),mud:$('#cMud'),fx:$('#cFx')};
+  const X={};for(const k in C)X[k]=C[k].getContext('2d');
+  const tool=$('#tool'),hint=$('#ghint'),toast=$('#toast'),tEl=$('#gTime'),bEl=$('#gBest');
+  const HINTS=['Scrub the mud off with the wash mitt. Get every corner.','Rub each black tar spot with the clay bar until it lifts.','Machine polish out the haze and swirls. Slow, overlapping passes.'];
+  const img=new Image();img.crossOrigin='anonymous';img.onerror=()=>{if(!img.dataset.f){img.dataset.f=1;img.removeAttribute('crossorigin');img.src='media/panel.jpg';}};img.src='https://images.pexels.com/photos/19132817/pexels-photo-19132817.jpeg?auto=compress&cs=tinysrgb&w=1000';
+  let W=0,H=0,DPR=1,stage=-1,playing=false,t0=0,timer=null,tars=[],init={mud:1,haze:1},last=null,best=+localStorage.getItem('carhub-best')||0;
+  const fmt=ms=>{const s=Math.floor(ms/1000);return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;};
+  if(best)bEl.textContent=fmt(best);
+  function cover(ctx,filter){const ir=img.width/img.height,cr=W/H;let w,h;if(ir>cr){h=H;w=H*ir;}else{w=W;h=W/ir;}ctx.save();if(filter)ctx.filter=filter;ctx.drawImage(img,(W-w)/2,(H-h)*.55,w,h);ctx.restore();}
+  function rnd(a,b){return a+Math.random()*(b-a);}
+  function setup(){
+    const r=panel.getBoundingClientRect();DPR=Math.min(1.5,devicePixelRatio||1);W=Math.round(r.width*DPR);H=Math.round(r.height*DPR);
+    for(const k in C){C[k].width=W;C[k].height=H;C[k].classList.remove('gone');}
+    cover(X.base);
+    // haze: dull, flat, swirled
+    const hz=X.haze;hz.clearRect(0,0,W,H);cover(hz,'saturate(.55) brightness(.74) contrast(.72) blur(2px)');
+    hz.fillStyle='rgba(225,215,205,.16)';hz.fillRect(0,0,W,H);
+    hz.lineWidth=.7*DPR;for(let i=0;i<70;i++){const cx=rnd(-.2,1.2)*W,cy=rnd(-.2,1.2)*H,rr=rnd(.15,.9)*Math.max(W,H);hz.strokeStyle=`rgba(255,255,255,${rnd(.06,.2)})`;
+      for(let j=0;j<6;j++){const a=rnd(0,6.28),rr2=rr+rnd(-20,20)*DPR;hz.beginPath();hz.arc(cx,cy,rr2,a,a+rnd(.05,.35));hz.stroke();}}
+    // tar
+    tars=[];const n=W>H?14:12;for(let i=0;i<n;i++){tars.push({x:rnd(.1,.9)*W,y:rnd(.35,.95)*H,r:rnd(7,15)*DPR,hp:1,blobs:Array.from({length:5},()=>[rnd(-1,1),rnd(-1,1),rnd(.4,.9)])});}
+    drawTar();
+    // mud
+    const md=X.mud;md.clearRect(0,0,W,H);
+    const g=md.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(112,88,60,.55)');g.addColorStop(.6,'rgba(98,74,48,.8)');g.addColorStop(1,'rgba(80,58,36,.93)');md.fillStyle=g;md.fillRect(0,0,W,H);
+    for(let i=0;i<260;i++){const x=rnd(0,W),y=rnd(0,H)*rnd(.4,1)+H*rnd(0,.5),rr=rnd(6,46)*DPR;const gg=md.createRadialGradient(x,y,0,x,y,rr);const a=rnd(.15,.5);
+      gg.addColorStop(0,`rgba(${rnd(60,95)|0},${rnd(42,70)|0},${rnd(25,45)|0},${a})`);gg.addColorStop(1,'rgba(80,60,40,0)');md.fillStyle=gg;md.fillRect(x-rr,y-rr,rr*2,rr*2);}
+    for(let i=0;i<900;i++){md.fillStyle=`rgba(${rnd(40,80)|0},${rnd(30,55)|0},20,${rnd(.3,.8)})`;md.beginPath();md.arc(rnd(0,W),rnd(.2,1)*H,rnd(.5,2.6)*DPR,0,7);md.fill();}
+    md.strokeStyle='rgba(60,42,24,.35)';for(let i=0;i<40;i++){const x=rnd(0,W);md.lineWidth=rnd(2,7)*DPR;md.beginPath();md.moveTo(x,H);md.lineTo(x+rnd(-30,30)*DPR,H-rnd(.1,.45)*H);md.stroke();}
+    X.fx.clearRect(0,0,W,H);
+    init.mud=alphaSum(C.mud);init.haze=alphaSum(C.haze);
+  }
+  function drawTar(){const t=X.tar;t.clearRect(0,0,W,H);tars.forEach(o=>{if(o.hp<=0)return;t.globalAlpha=Math.max(0,o.hp);
+    o.blobs.forEach(b=>{t.fillStyle='#120c07';t.beginPath();t.arc(o.x+b[0]*o.r*.7,o.y+b[1]*o.r*.6,o.r*b[2],0,7);t.fill();});
+    t.fillStyle='rgba(255,255,255,.25)';t.beginPath();t.arc(o.x-o.r*.3,o.y-o.r*.35,o.r*.18,0,7);t.fill();});t.globalAlpha=1;}
+  const probe=document.createElement('canvas');probe.width=60;probe.height=75;const pc=probe.getContext('2d',{willReadFrequently:true});
+  function alphaSum(cv){pc.clearRect(0,0,60,75);pc.drawImage(cv,0,0,60,75);const d=pc.getImageData(0,0,60,75).data;let s=0;for(let i=3;i<d.length;i+=4)s+=d[i];return s||1;}
+  function stamp(ctx,x,y,r,a){ctx.globalCompositeOperation='destination-out';const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(0,0,0,${a})`);g.addColorStop(.7,`rgba(0,0,0,${a*.8})`);g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2);ctx.globalCompositeOperation='source-over';}
+  function foam(x,y){const f=X.fx;for(let i=0;i<5;i++){const a=rnd(0,6.28),d=rnd(0,44)*DPR,rr=rnd(2,7)*DPR;f.fillStyle=`rgba(255,255,255,${rnd(.5,.9)})`;f.beginPath();f.arc(x+Math.cos(a)*d,y+Math.sin(a)*d,rr,0,7);f.fill();}}
+  const SC=()=>Math.max(1,Math.min(1.8,W/(340*DPR)));
+  function work(x,y,px,py){const dist=Math.hypot(x-px,y-py),steps=Math.max(1,Math.ceil(dist/(5*DPR)));
+    for(let i=1;i<=steps;i++){const ix=px+(x-px)*i/steps,iy=py+(y-py)*i/steps;
+      if(stage===0){stamp(X.mud,ix,iy,58*DPR*SC(),.16);if(i%3===0)foam(ix,iy);}
+      else if(stage===2){stamp(X.haze,ix,iy,50*DPR*SC(),.03);}
+    }
+    if(stage===1){let hit=false;tars.forEach(o=>{if(o.hp>0&&Math.hypot(o.x-x,o.y-y)<o.r+30*DPR*SC()){o.hp-=Math.min(.12,dist/(260*DPR))+.01;hit=true;}});if(hit)drawTar();}
+  }
+  // fx fade loop
+  (function fade(){if(playing){const f=X.fx;f.globalCompositeOperation='destination-out';f.fillStyle='rgba(0,0,0,.05)';f.fillRect(0,0,W,H);f.globalCompositeOperation='source-over';}requestAnimationFrame(fade);})();
+  function progress(){if(stage===0)return 1-alphaSum(C.mud)/init.mud;if(stage===1)return tars.filter(o=>o.hp<=0).length/tars.length;if(stage===2)return 1-alphaSum(C.haze)/init.haze;return 0;}
+  const NEED=[.9,1,.84];
+  function setStage(n){stage=n;X.fx&&X.fx.clearRect(0,0,W,H);tool.dataset.t=n;$$('.stg').forEach((e,i)=>{e.classList.toggle('on',i===n);e.classList.toggle('done',i<n);});if(n<3)hint.textContent=HINTS[n];}
+  function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(say._t);say._t=setTimeout(()=>toast.classList.remove('on'),1600);}
+  function check(){if(!playing)return;const p=Math.max(0,Math.min(1,progress()/NEED[stage]));$$('.stg')[stage].style.setProperty('--g',p);
+    if(p>=1){const layer=[C.mud,C.tar,C.haze][stage];layer.classList.add('gone');
+      if(stage<2){say(['Mud off. Now the tar.','Tar gone. Time to polish.'][stage]);setStage(stage+1);}else finish();}}
+  function finish(){playing=false;clearInterval(timer);const ms=performance.now()-t0;setStage(3);$$('.stg').forEach(e=>{e.classList.add('done');e.style.setProperty('--g',1);});
+    panel.classList.remove('playing');$('#shine').classList.remove('go');void $('#shine').offsetWidth;$('#shine').classList.add('go');
+    const nb=!best||ms<best;if(nb){best=ms;localStorage.setItem('carhub-best',ms);bEl.textContent=fmt(ms);}
+    hint.textContent='Not bad. Ours takes a bit longer, and it lasts.';
+    $('#gEndText').textContent=`Detailed in ${fmt(ms)}${nb?' · new best':''}. Want it done properly on your own car?`;
+    setTimeout(()=>$('#gEnd').classList.add('on'),1200);}
+  function start(){setup();setStage(0);playing=true;t0=0;tEl.textContent='0:00';panel.classList.add('playing');$('#gStart').classList.add('off');$('#gEnd').classList.remove('on');$('#shine').classList.remove('go');}
+  function pos(e){const r=panel.getBoundingClientRect();return [(e.clientX-r.left)*DPR,(e.clientY-r.top)*DPR,e.clientX-r.left,e.clientY-r.top];}
+  panel.addEventListener('pointerdown',e=>{if(!playing)return;const p=pos(e);last=p;try{panel.setPointerCapture(e.pointerId)}catch(_){}if(!t0){t0=performance.now();timer=setInterval(()=>tEl.textContent=fmt(performance.now()-t0),250);}});
+  panel.addEventListener('pointermove',e=>{const p=pos(e);tool.style.transform=`translate(${p[2]}px,${p[3]}px)`;panel.classList.add('hover');
+    if(!playing)return;const down=e.buttons>0||e.pointerType==='touch';if(e.pointerType==='mouse'&&!down){last=null;return;}
+    if(!t0){t0=performance.now();timer=setInterval(()=>tEl.textContent=fmt(performance.now()-t0),250);}
+    if(last)work(p[0],p[1],last[0],last[1]);last=p;});
+  ['pointerup','pointercancel'].forEach(ev=>panel.addEventListener(ev,()=>{last=null;}));
+  panel.addEventListener('pointerleave',()=>{last=null;panel.classList.remove('hover');});
+  setInterval(check,220);
+  $('#gGo').addEventListener('click',start);$('#gAgain').addEventListener('click',start);
+  img.onload=()=>{setup();};
+  let rw=0;addEventListener('resize',()=>{const w=panel.getBoundingClientRect().width;if(!playing&&Math.abs(w-rw)>30){rw=w;if(img.complete)setup();}});
+})();
 </script>
 </body>
 </html>
